@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#F8FAFC;color:#132a1a;font-family:'Plus Jakarta Sans','Hind Siliguri',sans-serif}
+.btn{@apply rounded-full px-4 py-2 font-bold transition active:scale-95}
+.inp{@apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-black}
